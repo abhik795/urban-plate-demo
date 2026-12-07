@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Urban Plate — thoughtful ingredients, bold flavours, and memorable dining. Explore our menu and order online.">
+  <meta name="theme-color" content="#171714">
+  <title>The Urban Plate | Food Worth Gathering For</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">A LITTLE SOMETHING DELICIOUS IS WAITING FOR YOU <span>✦</span> OPEN DAILY, 12 PM – 11 PM</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="The Urban Plate home">
+      <span class="brand-mark">UP</span>
+      <span class="brand-name">THE URBAN <b>PLATE</b><small>GOOD FOOD. GOOD MOOD.</small></span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#story">Our story</a>
+      <a href="#menu">The menu</a>
+      <a href="#experience">The experience</a>
+      <a href="#visit">Find us</a>
+      <a class="nav-order" href="#menu">Order food <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> FRESHLY MADE, ALWAYS</p>
+        <h1>Food worth<br><em>gathering</em> for.</h1>
+        <p class="hero-copy">Thoughtful ingredients. Big-hearted cooking. A table with room for everyone.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#menu">Explore the menu <span>↗</span></a>
+          <a class="text-link" href="#story">Get to know us <span>→</span></a>
+        </div>
+        <div class="hero-note"><span class="note-star">✳</span><span>MADE WITH CARE<br><b>SERVED WITH JOY</b></span></div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=1200&q=85" alt="Freshly prepared restaurant meal with vibrant ingredients">
+        <div class="image-stamp"><span>GOOD<br>FOOD</span><b>✳</b><span>GOOD<br>PEOPLE</span></div>
+        <div class="hero-caption">A fresh take on your favourites <span>EST. 2024</span></div>
+      </div>
+      <div class="hero-bottom"><span>SCROLL TO DISCOVER</span><span class="scroll-line"></span><span>01 / 04</span></div>
+    </section>
+
+    <section class="intro section-pad" id="story">
+      <div class="section-kicker">01 — A PLACE AT OUR TABLE</div>
+      <div class="intro-grid">
+        <h2>Simple things.<br><em>Done beautifully.</em></h2>
+        <div class="intro-copy">
+          <p class="large-copy">We believe the best meals are the ones that bring people closer.</p>
+          <p>At The Urban Plate, familiar favourites meet fresh ideas. We source thoughtfully, cook with heart, and make every visit feel like time well spent.</p>
+          <a class="underlined-link" href="#experience">A little more about us <span>↗</span></a>
+        </div>
+      </div>
+      <div class="values-row">
+        <div><span>✳</span><b>FRESH THINKING</b><small>Seasonal ingredients, chosen with care.</small></div>
+        <div><span>✳</span><b>MADE WITH HEART</b><small>Good food, never rushed.</small></div>
+        <div><span>✳</span><b>ROOM FOR ALL</b><small>Come as you are. Bring your people.</small></div>
+      </div>
+    </section>
+
+    <section class="menu-section section-pad" id="menu">
+      <div class="section-heading">
+        <div><div class="section-kicker">02 — SOMETHING FOR EVERY CRAVING</div><h2>The good stuff<span>.</span></h2></div>
+        <p>Made fresh. Full of flavour.<br>Always worth another bite.</p>
+      </div>
+      <div class="menu-toolbar">
+        <div class="filter-list" role="group" aria-label="Filter menu">
+          <button class="filter-btn active" data-filter="all">All dishes</button>
+          <button class="filter-btn" data-filter="starters">Starters</button>
+          <button class="filter-btn" data-filter="mains">Mains</button>
+          <button class="filter-btn" data-filter="desserts">Desserts</button>
+          <button class="filter-btn" data-filter="drinks">Drinks</button>
+        </div>
+        <button class="cart-open" id="cartOpen" aria-label="Open shopping cart">Your order <span id="cartCount">0</span> <b>↗</b></button>
+      </div>
+      <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+      <p class="menu-footnote">A note from our kitchen: ingredients and availability may vary. Please tell us about any allergies before ordering.</p>
+    </section>
+
+    <section class="feature" id="experience">
+      <div class="feature-image">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1200&q=85" alt="Warmly lit restaurant dining table set for dinner">
+      </div>
+      <div class="feature-copy">
+        <div class="section-kicker">03 — MORE THAN A MEAL</div>
+        <h2>Stay for the<br><em>feeling.</em></h2>
+        <p>Long lunches, spontaneous dinners, one more dessert. We made this space for the moments that turn into memories.</p>
+        <a class="button button-light" href="#visit">Plan your visit <span>↗</span></a>
+        <div class="feature-signoff">YOUR TABLE IS WAITING. <span>✳</span></div>
+      </div>
+    </section>
+
+    <section class="visit section-pad" id="visit">
+      <div class="section-kicker">04 — COME ON IN</div>
+      <div class="visit-grid">
+        <div><h2>Good food.<br><em>Right this way.</em></h2><p class="visit-lead">Find your way to our table. We'd love to see you.</p></div>
+        <div class="visit-details">
+          <div><span class="detail-label">FIND US</span><p>12 Market Street<br>Your City, Your State</p><a class="underlined-link" href="https://maps.google.com/?q=restaurant" target="_blank" rel="noopener">Get directions ↗</a></div>
+          <div><span class="detail-label">OPENING HOURS</span><p>Monday – Sunday<br>12:00 PM – 11:00 PM</p><small>Kitchen closes at 10:30 PM</small></div>
+          <div><span class="detail-label">SAY HELLO</span><p>+91 98765 43210<br>hello@theurbanplate.example</p><a class="underlined-link" href="tel:+919876543210">Call the restaurant ↗</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p>GOOD FOOD IS BETTER TOGETHER</p><h2>See you <em>around</em> the table.</h2><a href="#menu">Find your next favourite ↗</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">UP</span><span class="brand-name">THE URBAN <b>PLATE</b><small>GOOD FOOD. GOOD MOOD.</small></span></a>
+    <span>© <span id="year"></span> THE URBAN PLATE. MADE WITH CARE.</span>
+    <a href="#top">BACK TO TOP ↑</a>
+  </footer>
+
+  <div class="cart-overlay" id="cartOverlay" aria-hidden="true">
+    <button class="overlay-backdrop" id="cartBackdrop" aria-label="Close cart"></button>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="cart-header"><div><span class="section-kicker">FRESHLY PICKED</span><h2 id="cartTitle">Your order</h2></div><button class="icon-button" id="cartClose" aria-label="Close cart">×</button></div>
+      <div class="cart-items" id="cartItems"><p class="empty-cart">Your basket is waiting for something delicious.</p></div>
+      <div class="cart-footer"><div class="cart-total"><span>Subtotal</span><b id="cartTotal">₹0</b></div><p>Delivery charges, if any, can be confirmed by the restaurant.</p><button class="button button-primary checkout-btn" id="checkoutBtn">Order on WhatsApp <span>↗</span></button></div>
+    </aside>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
